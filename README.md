@@ -1,6 +1,6 @@
 ### Shpetim Ujkani
 
-**Senior Designer, Security UX at Google** · Vienna, Austria
+**Design Lead, Security UX at Google** · Vienna, Austria
 
 #### Building a safer digital future through design-driven cybersecurity & AI.
 
