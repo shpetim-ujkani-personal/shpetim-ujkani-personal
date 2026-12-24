@@ -1,23 +1,21 @@
 ### Shpetim Ujkani
 
-**UX Lead & Product Designer · Enterprise Security, Agentic AI & 0→1 Platforms**  
-Vienna, Austria
+**Senior Designer, Security UX at Google** · Vienna, Austria
 
-I lead platform architecture, design systems, and agentic AI UX at **Google Security Operations**—turning deep technical ambiguity into clear, trustworthy enterprise software. Previously Founding Head of Design at **Intrigue** (acquired by Mandiant) and Senior Staff UX Designer at **Mandiant** (acquired by Google).
+#### Building a safer digital future through design-driven cybersecurity & AI.
 
-With a background in Computer Science and English Literature, I am currently pursuing an **MSc in Applied Artificial Intelligence** at the University of Huddersfield.
-
----
-
-#### Focus Areas
-
-- **Agentic AI & Human-in-the-Loop UX** — Designing observable, trustworthy, and controllable AI workflows for high-stakes security operations.
-- **0→1 Platform Architecture** — Scaling complex enterprise products from early-stage foundation through post-acquisition integration.
-- **Onboarding & Information Architecture** — Simplifying dense enterprise ecosystems into guided, product-centric experiences (featured on the **Google Cloud Next** keynote stage).
-- **Design Systems & Craft** — Tokenized design systems, accessible multi-theme UI, and calm high-density telemetry interfaces.
+I lead platform architecture, design systems, and agentic AI strategy at Google Security Operations—turning deep technical ambiguity into clear product direction and lasting craft.
 
 ---
 
-#### Elsewhere
+### Get to know me
 
-[Portfolio](https://www.shpetimujkani.com) · [LinkedIn](https://www.linkedin.com/in/shpetimujkani) · [Unsplash](https://unsplash.com/@shpetimujkani) · [Dribbble](https://dribbble.com/ShpetimUjkani)
+**Curious by nature, grounded in books, travel, and craft.**
+
+I’m Shpetim—a designer based in Vienna drawn to the space where literature, technology, and calm visual clarity meet. Outside of work, I spend a lot of time working through a growing stack of design, science, and fiction books—or wandering somewhere new with a camera.
+
+Studying computer science, English literature, and now applied artificial intelligence shaped how I look at both life and design: quiet the noise, respect people’s attention, and care deeply about the details that make complex things feel effortless.
+
+---
+
+[Portfolio](https://www.shpetimujkani.com) · [LinkedIn](https://www.linkedin.com/in/shpetimujkani) · [Dribbble](https://dribbble.com/ShpetimUjkani) · [Unsplash](https://unsplash.com/@shpetimujkani)
