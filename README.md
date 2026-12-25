@@ -18,4 +18,4 @@ I’m a big believer that creative output depends on what you take in outside of
 
 ---
 
-[Portfolio](https://shpetimujkani.com) · [LinkedIn](https://www.linkedin.com/in/shpetimujkani) · [Dribbble](https://dribbble.com/ShpetimUjkani) · [Unsplash](https://unsplash.com/@shpetimujkani) · [Goodreads](https://www.goodreads.com/user/show/39467699)
+[Portfolio](https://shpetimujkani.com) · [LinkedIn](https://www.linkedin.com/in/shpetimujkani) · [Unsplash](https://unsplash.com/@shpetimujkani) · [Goodreads](https://www.goodreads.com/user/show/39467699)
