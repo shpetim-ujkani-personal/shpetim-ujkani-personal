@@ -4,7 +4,7 @@
 
 #### Building a safer digital future through design-driven cybersecurity & AI.
 
-I lead platform architecture, design systems, and agentic AI strategy at Google Security Operations—turning deep technical ambiguity into clear product direction and lasting craft.
+I lead platform architecture, design systems, and agentic AI strategy at Google Security Operations, turning deep technical ambiguity into clear product direction and lasting craft.
 
 ---
 
