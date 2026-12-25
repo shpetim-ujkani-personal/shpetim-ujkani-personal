@@ -10,7 +10,7 @@ I lead platform architecture, design systems, and agentic AI strategy at Google 
 
 ### Get to know me
 
-**Curious by nature, grounded in books, travel, and craft.**
+**Between technology and humanity, with a bias for clarity and craft.**
 
 I’m Shpetim, a designer based in Vienna with a background spanning computer science, English literature, and now an MSc in Applied AI. What fascinates me most about craft is the human side of it: understanding how people think and make decisions, how behavioral and cognitive sciences shape our daily choices, and how thoughtful design can guide them.
 
